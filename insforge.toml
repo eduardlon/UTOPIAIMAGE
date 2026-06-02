@@ -1,0 +1,31 @@
+[auth]
+allowed_redirect_urls = [
+  "http://127.0.0.1:5173/auth/callback",
+  "http://localhost:5173/auth/callback",
+  "http://127.0.0.1:5173/auth/sign-in",
+  "http://localhost:5173/auth/sign-in",
+  "http://127.0.0.1:5173/auth/reset-password",
+  "http://localhost:5173/auth/reset-password",
+  "https://cjtr7mgb.insforge.site/auth/callback",
+  "https://cjtr7mgb.insforge.site/auth/sign-in",
+  "https://cjtr7mgb.insforge.site/auth/reset-password",
+]
+require_email_verification = true
+verify_email_method = "code"
+reset_password_method = "code"
+
+[auth.password]
+min_length = 6
+require_number = false
+require_lowercase = false
+require_uppercase = false
+require_special_char = false
+
+[auth.smtp]
+enabled = false
+host = ""
+port = 465
+username = ""
+sender_email = ""
+sender_name = ""
+min_interval_seconds = 60
